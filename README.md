@@ -1,16 +1,49 @@
-## Hi there 👋
+<h1 align="center">Hi 👋 I'm Khắc Lâm</h1>
+<h3 align="center">Cybersecurity Student | Malware Analysis | Digital Forensics</h3>
 
-<!--
-**khaclam-sec6/khaclam-sec6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+🔐 Passionate about understanding how attacks work and how to defend them  
+🧠 Currently learning Reverse Engineering & Windows Internals  
+💻 I write security tools and practice CTF challenges  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧰 Skills
+- C / C++
+- Python
+- Bash
+- Linux
+- Networking Fundamentals
+
+---
+
+### 🔍 Interests
+- Malware Analysis
+- DFIR (Digital Forensics & Incident Response)
+- Exploitation
+- Web Security
+
+---
+
+### 🛠 Tools I Use
+Ghidra • IDA • Wireshark • Volatility • Git • Burp Suite • Linux
+
+---
+
+### 📚 Currently Learning
+- PE File Structure
+- Windows API
+- Memory Forensics
+- Assembly x86/x64
+
+---
+
+### 📫 Contact
+Email: khaclamm436@gmail.com
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=khaclam-sec6&show_icons=true&theme=tokyonight"/>
+</p>
