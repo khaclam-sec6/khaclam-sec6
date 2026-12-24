@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:161b22,70:1a1b27,100:7aa2f7&height=220&section=header&text=Khac%20Lam&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Information%20Security%20%40%20PTIT%20%C2%B7%20Hanoi%2C%20Vietnam&descAlignY=56&descSize=17&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:161b22,70:1a1b27,100:00ff41&height=220&section=header&text=Khac%20Lam&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Information%20Security%20%40%20PTIT%20%C2%B7%20Malware%20Analysis%20%C2%B7%20DFIR&descAlignY=56&descSize=17&animation=fadeIn" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2600&pause=800&color=7AA2F7&center=true&vCenter=true&width=680&lines=%24+whoami+%E2%80%94+malware+analyst+in+training;%24+cat+focus.txt+%E2%80%94+DFIR+%7C+Reverse+Engineering;%24+./build_tools.sh+%E2%80%94+Python+%26+C%2B%2B;%24+./play_ctf.sh+%E2%80%94+learning+by+breaking+things)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2600&pause=800&color=00ff41&center=true&vCenter=true&width=680&lines=%24+whoami+%E2%80%94+malware+analyst+in+training;%24+cat+focus.txt+%E2%80%94+DFIR+%7C+Reverse+Engineering;%24+./build_tools.sh+%E2%80%94+Python+%26+C%2B%2B;%24+./play_ctf.sh+%E2%80%94+learning+by+breaking+things)](https://git.io/typing-svg)
 
-![Profile views](https://komarev.com/ghpvc/?username=khaclam-sec6&style=for-the-badge&color=7aa2f7)
+![Profile views](https://komarev.com/ghpvc/?username=khaclam-sec6&style=for-the-badge&color=00ff41)
 [![GitHub followers](https://img.shields.io/github/followers/khaclam-sec6?style=for-the-badge&logo=github&color=1a1b27)](https://github.com/khaclam-sec6?tab=followers)
 
 </div>
@@ -51,12 +51,12 @@ and play CTF to keep the fundamentals sharp.
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=khaclam-sec6&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khaclam-sec6&layout=compact&theme=tokyonight&hide_border=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=khaclam-sec6&show_icons=true&theme=dark&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khaclam-sec6&layout=compact&theme=dark&hide_border=true)
 
-![Streak](https://streak-stats.demolab.com?user=khaclam-sec6&theme=tokyonight&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=khaclam-sec6&theme=dark&hide_border=true)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=khaclam-sec6&theme=tokyo-night&hide_border=true&area=true)
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=khaclam-sec6&theme=react-dark&hide_border=true&area=true)
 
 </div>
 
@@ -74,7 +74,7 @@ and play CTF to keep the fundamentals sharp.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:1a1b27,100:0d1117&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:1a1b27,100:0d1117&height=110&section=footer" width="100%" />
 
 <sub>“Understand the system well enough to break it — then build it back stronger.”</sub>
 
