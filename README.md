@@ -56,8 +56,6 @@ and play CTF to keep the fundamentals sharp.
 
 ![Streak](https://streak-stats.demolab.com?user=khaclam-sec6&theme=dark&hide_border=true)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=khaclam-sec6&theme=react-dark&hide_border=true&area=true)
-
 </div>
 
 ## 🐍 Contribution snake
