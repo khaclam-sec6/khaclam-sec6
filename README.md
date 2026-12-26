@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:161b22,70:1a1b27,100:00ff41&height=220&section=header&text=Khac%20Lam&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Information%20Security%20%40%20PTIT%20%C2%B7%20Malware%20Analysis%20%C2%B7%20DFIR&descAlignY=56&descSize=17&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:161b22,70:1a1b27,100:00ff41&height=220&section=header&text=Khac%20Lam&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Information%20Security%20%C2%B7%20Malware%20Analysis%20%C2%B7%20DFIR&descAlignY=56&descSize=17&animation=fadeIn" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2600&pause=800&color=00ff41&center=true&vCenter=true&width=680&lines=%24+whoami+%E2%80%94+malware+analyst+in+training;%24+cat+focus.txt+%E2%80%94+DFIR+%7C+Reverse+Engineering;%24+./build_tools.sh+%E2%80%94+Python+%26+C%2B%2B;%24+./play_ctf.sh+%E2%80%94+learning+by+breaking+things)](https://git.io/typing-svg)
 
@@ -11,7 +11,7 @@
 
 ## 🧬 About me
 
-Information Security student at **PTIT** (Posts and Telecommunications Institute of Technology), Hanoi.
+Information Security student.
 I learn security by taking systems apart: how malware behaves, how Windows works under the hood,
 and how evidence survives in memory and on disk. I write small tools to automate the boring parts
 and play CTF to keep the fundamentals sharp.
